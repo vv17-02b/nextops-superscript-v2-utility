@@ -1,4 +1,4 @@
-# NextOps scaffold generators
+﻿# NextOps scaffold generators
 
 This repository provides a backend and frontend generator for a NestJS/Prisma
 API and a Next.js admin UI. Both generators use the shared model and DTO
@@ -340,7 +340,7 @@ features that already exist.
 7. Integrate payments only through a selected provider. Verify webhook
    signatures server-side, make event processing idempotent, reconcile payment
    and order states, record operational failures, and provide a provider test
-   mode. Never trust a browser-supplied “paid” status as proof of payment.
+   mode. Never trust a browser-supplied вЂњpaidвЂќ status as proof of payment.
 8. Add operational endpoints and observability: health/readiness checks that
    do not reveal configuration, structured logs with secrets redacted,
    error/latency metrics, and alerts for service failures.
@@ -397,11 +397,11 @@ custom: ["https://www.privat24.ua/send/kz1a4"]
 
 @"
 
-## Support the project ☕
+## Support the project в•
 
 If **NextOps Scaffold Generators** saved you development time, consider buying me a coffee to support further open-source development and developer content:
 
-[![Buy Me A Coffee](https://shields.io)](https://www.privat24.ua/send/kz1a4)
+[![Buy Me A Coffee](https://shields.io/badge/Buy%20Me%20a%20Coffee-Privat24-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.privat24.ua/send/kz1a4)
 "@ | Add-Content -Path README.md -Encoding utf8
 
 @"
@@ -415,8 +415,9 @@ nextops-frontend/
 Thumbs.db
 "@ | Out-File -FilePath .gitignore -Encoding utf8
 
-## Support the project ☕
+## Support the project в•
 
 If **NextOps Scaffold Generators** saved you development time, consider buying me a coffee to support further open-source development and developer content:
 
-[![Buy Me A Coffee](https://shields.io)](https://privat24.ua)
+[![Buy Me A Coffee](https://shields.io/badge/Buy%20Me%20a%20Coffee-Privat24-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.privat24.ua/send/kz1a4)
+
