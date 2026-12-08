@@ -377,3 +377,4 @@ features that already exist.
   the application to multiple independent customers.
 - Payment features are not represented as real payment processing until a
   provider integration and server-side webhook verification are implemented.
+
