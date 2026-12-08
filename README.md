@@ -1,5 +1,8 @@
 ﻿# NextOps scaffold generators
 
+[![Buy Me A Coffee](https://shields.io)](https://www.privat24.ua/send/kz1a4)
+
+
 This repository provides a backend and frontend generator for a NestJS/Prisma
 API and a Next.js admin UI. Both generators use the shared model and DTO
 definition in `scaffold-schema.js`, so generated routes, form fields, hook
@@ -401,10 +404,7 @@ custom: ["https://www.privat24.ua/send/kz1a4"]
 
 If **NextOps Scaffold Generators** saved you development time, consider buying me a coffee to support further open-source development and developer content:
 
-[![Buy Me A Coffee](https://shields.io/badge/Buy%20Me%20a%20Coffee-Privat24-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://privat24.ua/send/kz1a4)
 
-## Support the Project
 
-If NextOps Scaffold Generators saved you development time, consider buying me a coffee to support further open-source development:
 
 [![Buy Me A Coffee](https://shields.io)](https://www.privat24.ua/send/kz1a4)
