@@ -1,4 +1,5 @@
-﻿node_modules/
+@"
+node_modules/
 .env
 .env.local
 .env.*.local
@@ -6,3 +7,4 @@ nextops-backend/
 nextops-frontend/
 .DS_Store
 Thumbs.db
+"@ | Out-File -FilePath .gitignore -Encoding utf8
