@@ -397,27 +397,8 @@ custom: ["https://www.privat24.ua/send/kz1a4"]
 
 @"
 
-## Support the project в•
+## Support the project
 
 If **NextOps Scaffold Generators** saved you development time, consider buying me a coffee to support further open-source development and developer content:
 
-[![Buy Me A Coffee](https://shields.io/badge/Buy%20Me%20a%20Coffee-Privat24-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.privat24.ua/send/kz1a4)
-"@ | Add-Content -Path README.md -Encoding utf8
-
-@"
-node_modules/
-.env
-.env.local
-.env.*.local
-nextops-backend/
-nextops-frontend/
-.DS_Store
-Thumbs.db
-"@ | Out-File -FilePath .gitignore -Encoding utf8
-
-## Support the project в•
-
-If **NextOps Scaffold Generators** saved you development time, consider buying me a coffee to support further open-source development and developer content:
-
-[![Buy Me A Coffee](https://shields.io/badge/Buy%20Me%20a%20Coffee-Privat24-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.privat24.ua/send/kz1a4)
-
+[![Buy Me A Coffee](https://shields.io/badge/Buy%20Me%20a%20Coffee-Privat24-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://privat24.ua/send/kz1a4)
