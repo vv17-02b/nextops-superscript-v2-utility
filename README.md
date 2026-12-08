@@ -1,6 +1,6 @@
 ﻿# NextOps scaffold generators
 
-[![Buy Me A Coffee](https://shields.io)](https://privat24.ua)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-Support_NextOps-52A447?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white)](https://www.privat24.ua/send/kz1a4)
 
 
 This repository provides a backend and frontend generator for a NestJS/Prisma
@@ -377,4 +377,5 @@ features that already exist.
   the application to multiple independent customers.
 - Payment features are not represented as real payment processing until a
   provider integration and server-side webhook verification are implemented.
+
 
