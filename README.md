@@ -1,6 +1,6 @@
 ﻿# NextOps scaffold generators
 
-[![Buy Me A Coffee](https://shields.io)](https://www.privat24.ua/send/kz1a4)
+[![Buy Me A Coffee](https://shields.io)](https://privat24.ua)
 
 
 This repository provides a backend and frontend generator for a NestJS/Prisma
@@ -377,34 +377,3 @@ features that already exist.
   the application to multiple independent customers.
 - Payment features are not represented as real payment processing until a
   provider integration and server-side webhook verification are implemented.
-
-
-cd "C:\Users\Admin\Documents\nextops-superscript-v2-utility"
-
-if (Test-Path "C:\Users\Admin\Desktop\.github") {
-    Move-Item -Path "C:\Users\Admin\Desktop\.github" -Destination . -Force
-} else {
-    New-Item -ItemType Directory -Force -Path .github
-}
-cd "C:\Users\Admin\Documents\nextops-superscript-v2-utility"
-
-if (Test-Path "C:\Users\Admin\Desktop\.github") {
-    Move-Item -Path "C:\Users\Admin\Desktop\.github" -Destination . -Force
-} else {
-    New-Item -ItemType Directory -Force -Path .github
-}
-
-@"
-custom: ["https://www.privat24.ua/send/kz1a4"]
-"@ | Out-File -FilePath .github\FUNDING.yml -Encoding utf8
-
-@"
-
-## Support the project
-
-If **NextOps Scaffold Generators** saved you development time, consider buying me a coffee to support further open-source development and developer content:
-
-
-
-
-[![Buy Me A Coffee](https://shields.io)](https://www.privat24.ua/send/kz1a4)
